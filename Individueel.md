@@ -15,7 +15,7 @@
 <details>
 <summary> Trisjan </summary>
 
-
+![WhatsApp Image 2024-01-09 at 11 31 59](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5ab62836-de98-4c4e-96ca-531335b64191)
 </details>
 
 <details>
