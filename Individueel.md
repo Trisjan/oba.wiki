@@ -16,6 +16,11 @@
 
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/9ab49067-9c0e-48ba-9374-a9d3c95e1713)
 
+### Breakpoint 
+
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/bf761f19-1c87-48b3-adc3-1da6a0e3ce5b)
+
+
 [figma Link](https://www.figma.com/file/81yxJM7bQ4W3YB8w812jLf/Release-candidate?type=design&node-id=9%3A60&mode=design&t=CpuYU8Ky9fYdd5qS-1)
 
 </details>
