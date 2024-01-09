@@ -12,6 +12,10 @@
 
 ![WhatsApp Image 2024-01-09 at 11 25 24](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/859251ad-8fa8-44c9-850c-c64afb868a89)
 
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/9ab49067-9c0e-48ba-9374-a9d3c95e1713)
+
+[figma Link](https://www.figma.com/file/81yxJM7bQ4W3YB8w812jLf/Release-candidate?type=design&node-id=9%3A60&mode=design&t=CpuYU8Ky9fYdd5qS-1)
+
 </details>
 
 <details>
