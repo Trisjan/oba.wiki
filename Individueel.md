@@ -5,6 +5,8 @@
 
 ![WhatsApp Image 2024-01-09 at 11 26 11](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/c9037565-8fb2-4521-811c-edbf009f996d)
 
+<img width="790" alt="Screenshot 2024-01-09 at 14 27 34" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/efc92bc9-2111-4db3-a0e1-0e131e08c469">
+
 </details>
 
 <details>
