@@ -17,8 +17,10 @@
 <details>
 <summary> Trisjan </summary>
 
-![WhatsApp Image 2024-01-09 at 11 31 59](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5ab62836-de98-4c4e-96ca-531335b64191)
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5ab62836-de98-4c4e-96ca-531335b64191" width="80%">
 </details>
+
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/0aba48f6-8dd7-4083-92ae-c3f6294a37a4" width="80%">
 
 <details>
 <summary> Emona </summary>
