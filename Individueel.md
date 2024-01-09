@@ -24,6 +24,8 @@
 <summary> Emona </summary>
 <img width="887" alt="Schermafbeelding 2024-01-09 om 11 27 40" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/fc55b138-bddb-4525-88fe-8086878a8f9b">
 
+<img width="926" alt="Schermafbeelding 2024-01-09 om 12 27 28" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/928b312e-a375-4b41-8645-6dc614eaf9f4">
+
 
 </details>
 
