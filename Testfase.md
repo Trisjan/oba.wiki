@@ -9,4 +9,4 @@ Deze hebben wij zo gebruikt
 
 Uit de color contrast analyser hebben we de volgende test resultaten gekregen
 
-<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8fb6d32c-c561-42fc-ae27-35bc1b7ad343" width="20%">
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8fb6d32c-c561-42fc-ae27-35bc1b7ad343" width="40%">
