@@ -11,3 +11,15 @@ Op 8-01 hebben we de werkwijze van DLC ingevuld en alle relevante aspecten overz
 
 
 </details>
+
+
+<details>
+<summary> 09-01-2024 </summary>
+
+op 9 januari, hebben we als team een checklist opgesteld met de taken die we willen uitvoeren. We zijn begonnen met de schetsen voor de homepage, waarbij we rekening hielden met zowel de eisen van de opdrachtgever als de behoeften van onze gebruikers. Na het afronden van de schetsen zijn we overgegaan tot het maken van het visuele ontwerp op Figma, wat succesvol is verlopen. **We hebben de taken verdeeld:**
+* Duneya werkt aan de zoekbutton met de pop-up
+* Ivar aan de chatbox met pop-up
+* Trisjan aan de carrousel
+* Emona aan de navigatie.
+
+</details>
