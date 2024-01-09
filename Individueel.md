@@ -50,3 +50,15 @@
 
 
 # Bouwfase
+
+# Presentaties 
+<details>
+<summary> Duneya</summary>
+
+Tijdens de ontwerpfase hebben we individueel onze ideeën voor de Homepage geschetst. Gelukkig konden we uit deze ideeën veel leuke elementen halen. Van de overeengekomen ideeën zijn we vervolgens individueel aan de slag gegaan met het maken van het visuele ontwerp op Figma. Daarna hebben we onze ontwerpen aan elkaar gepresenteerd. Dit was een zeer leerzame en spannende ervaring voor mij, aangezien het mijn eerste keer was dat ik mijn ontwerp presenteerde. Ik heb tijdens deze presentatie veel geleerd, met name over kleurgebruik, het verminderen van tekst en het verkennen van nieuwe mogelijkheden in Figma. Ik kon mijn ideeën goed uitleggen en kreeg complimenten over mijn ontwerp. 
+
+
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/e51f811e-2dd9-4caa-8be2-26dc58590d23)
+
+
+</details>
