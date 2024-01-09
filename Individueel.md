@@ -1,3 +1,5 @@
+# Ontwerpfase
+
 <details>
 <summary> Ivar </summary>
 
@@ -29,3 +31,6 @@
 
 
 </details>
+
+
+# Bouwfase
