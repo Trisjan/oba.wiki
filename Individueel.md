@@ -57,10 +57,13 @@
 
 ### Ontwerpfase 
 
-Tijdens de ontwerpfase hebben we individueel onze ideeën voor de Homepage geschetst. Gelukkig konden we uit deze ideeën veel leuke elementen halen. Van de overeengekomen ideeën zijn we vervolgens individueel aan de slag gegaan met het maken van het visuele ontwerp op Figma. Daarna hebben we onze ontwerpen aan elkaar gepresenteerd. Dit was een zeer leerzame en spannende ervaring voor mij, aangezien het mijn eerste keer was dat ik mijn ontwerp presenteerde. Ik heb tijdens deze presentatie veel geleerd, met name over kleurgebruik, het verminderen van tekst en het verkennen van nieuwe mogelijkheden in Figma. Ik kon mijn ideeën goed uitleggen en kreeg complimenten over mijn ontwerp. 
+Tijdens de ontwerpfase hebben we apart onze ideeën geschetst voor de Homepage. Gelukkig konden we uit deze ideeën veel leuks halen. We hebben vervolgens van de afgesproken ideeën individueel visual designs gemaakt op Figma en deze aan elkaar gepresenteerd. Dit was echt een leerzame en spannende ervaring voor mij, aangezien dit de eerste keer was dat ik mijn ontwerp presenteerde. Ik heb veel geleerd, vooral over kleurgebruik, het verminderen van tekst en het ontdekken van nieuwe functies in Figma. Ik kon mijn ideeën goed uitleggen en kreeg complimenten over mijn ontwerp. Veel elementen van mijn ontwerp zijn gekozen en sommige dingen zijn zelfs verbeterd op basis van het teamoverleg en tests.
 
 
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/e51f811e-2dd9-4caa-8be2-26dc58590d23)
+
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/2b8d8554-6e30-481b-a60b-3a42b0d83a68)
+
 
 
 </details>
