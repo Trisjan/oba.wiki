@@ -16,7 +16,7 @@
 
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/9ab49067-9c0e-48ba-9374-a9d3c95e1713)
 
-### Breakpoint 
+### Breakdown schets 
 
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/bf761f19-1c87-48b3-adc3-1da6a0e3ce5b)
 
