@@ -48,7 +48,7 @@ Maak de website toegankelijk voor mensen met verschillende vaardigheden en behoe
 
 Geef gebruikers duidelijke feedback wanneer ze acties ondernemen, zoals het invullen van formulieren. Valideer gegevens in realtime om fouten te minimaliseren.
 
-## Variabele fonts met Css opdracht
+## Font (Poppins) kenmerken en eigenschappen
 Wij gebruiken de font Poppins en we hebben onze font geanalyseerd op de website [Wakamai Fondue](https://wakamaifondue.com/).
 
 Eigenschappen:
