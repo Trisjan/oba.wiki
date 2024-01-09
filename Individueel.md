@@ -1,15 +1,15 @@
 <details>
 <summary> Ivar </summary>
-<details>
+</details>
 <details>
 <summary> Duneya </summary>
-<details>
+</details>
 <details>
 <summary> Trisjan </summary>
-<details>
+</details>
 <details>
 <summary> Emona </summary>
-<details>
+</details>
 <details>
 <summary> Eliza </summary>
-<details>
+</details>
