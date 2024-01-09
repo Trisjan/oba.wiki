@@ -22,4 +22,6 @@ op 9 januari, hebben we als team een checklist opgesteld met de taken die we wil
 * Trisjan aan de carrousel
 * Emona aan de navigatie.
 
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/de10db01-f9ef-442b-95c2-6c471f9d3c0e)
+
 </details>
