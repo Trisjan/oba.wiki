@@ -11,6 +11,9 @@ Na het schetsen van een lo-fi schets hebben we een hi-fi schets uitgewerkt in fi
 
 # Breakdown schets
 
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/53f90f73-d4ed-4560-9e15-80adbe49e14e)
+
+
 
 # Wireflow
 
