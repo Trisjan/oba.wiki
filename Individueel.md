@@ -28,8 +28,10 @@
 <details>
 <summary> Trisjan </summary>
 
+### Lo-Fi schets
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5ab62836-de98-4c4e-96ca-531335b64191" width="80%">
 
+### Hi-Fi schets
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/0aba48f6-8dd7-4083-92ae-c3f6294a37a4" width="80%">
 </details>
 
@@ -53,17 +55,36 @@
 
 # Presentaties 
 <details>
+<summary> Ivar </summary>
+
+</details>
+
+<details>
 <summary> Duneya</summary>
 
 ### Ontwerpfase 
 
 Tijdens de ontwerpfase hebben we apart onze ideeën geschetst voor de Homepage. Gelukkig konden we uit deze ideeën veel leuks halen. We hebben vervolgens van de afgesproken ideeën individueel visual designs gemaakt op Figma en deze aan elkaar gepresenteerd. Dit was echt een leerzame en spannende ervaring voor mij, aangezien dit de eerste keer was dat ik mijn ontwerp presenteerde. Ik heb veel geleerd, vooral over kleurgebruik, het verminderen van tekst en het ontdekken van nieuwe functies in Figma. Ik kon mijn ideeën goed uitleggen en kreeg complimenten over mijn ontwerp. Veel elementen van mijn ontwerp zijn gekozen en sommige dingen zijn zelfs verbeterd op basis van het teamoverleg en tests.
 
-
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/e51f811e-2dd9-4caa-8be2-26dc58590d23)
 
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/2b8d8554-6e30-481b-a60b-3a42b0d83a68)
 
+</details>
+
+<details>
+<summary> Trisjan </summary>
+Tijdens de ontwerpfase heb ik mijn eigen idee geschetst voor de Homepage. Ik heb dit gedaan doormiddel van de feedback van de vorige sprint van de opdrachtgever. We wilden als team opnieuw visualiseren hoe we zijn feedback konden verwerken in onze website. Het was een leerzame taak omdat ik mezelf niet zo creatief vind op het gebied van design. We gingen na het schetsen onze ontwerpen presenteren. Dit deden we eerst bij onze lo-fi schetsen. Daarna hebben we overlegd wat we goed en minder goed vonden van elkaars ontwerp. Vervolgens hebben we onze schetsen hi-fi gemaakt. Daarna heb ik deze opnieuw gepresenteerd. Ik kreeg hieruit nuttige feedback en complimenten voor mijn ontwerp. Wat ik uit het presenteren heb geleerd is hoe ik mijn ontwerpkeuzes kan overbrengen. Een voorbeeld hiervan is dat we als feedback kregen dat Mark de kleur rood minder wilt zien omdat dat een andere gedachtegang geeft dan wat bedoeld is. Ik heb dus gebruik gemaakt van goud omdat goud een kleur is wat wordt geasocieerd met overwinning, waardevol en rijkdom. Dit vond ik een goede ontwerpkeuze omdat je als OBA-lid een lidmaatschap betaald, dus wanneer je inlogd wil ik dat je ziet dat je in je eigen omgeving zit wat een waarde met zich meebrengt. Dus ipv rood wordt de logo ook goud. Na het opnieuw overleggen hebben we besproken welke elementen we gaan meenemen naar het final design.
+</details>
+
+<details>
+<summary> Emona </summary>
+
+
+</details>
+
+<details>
+<summary> Eliza </summary>
 
 
 </details>
