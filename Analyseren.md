@@ -81,6 +81,18 @@ Ook hebben wij gebruik gemaakt van planningpoker om te bepalen welke taken behap
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/02ee2e70-a082-42f4-a2f0-d0d32a8eb83d" width="79%">
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/bcfe4f7f-5d10-499a-920e-62843ed6ae5c" width="12%">
 
+## Sprintplanning
+Nu we een projectboard hebben gemaakt hebben we een sprintplanning kunnen maken hoe we aan de slag gaan met de website. We gaan als team individueel aan de slag aan de website.
+
+### Week 1
+In week 1 gaan we aan de slag met de analyse en ontwerp fase. We gaan in kaart brengen welke taken er zijn waar aan gewerkt zal worden en wie welke taken zal oppakken. Daarnaast maken we nieuwe schetsen van de gekregen feedback per pagina. Ook maken we in de analyse fase een nieuwe teamcanvas om te zien welke sterke punten we in het team hebben en welke zwakke punten. Daarna gaan we proberen buddies te maken van iemand die een zwak punt heeft en die gene te koppelen aan een persoon die sterk is in dat punt. Hierna gaan we code conventies maken om consistente code op te kunnen leveren. Het is van belang iedereen een structuur aan houdt in de code en niet dat we allemaal verschillende soort code opleveren (denk hierbij aan benamingen van classes en custom properties zodat de zelfde kleur of font size wordt gebruikt). Daarna gaan we een begin maken aan code en zullen we elke dag een standup houden.
+
+### Week 2 
+In week 2 gaan we verder met de bouwfase. In deze week is het van belang dat we zoveel mogelijk bouwen en dit communiceren naar het team wanneer hij/zij vast loopt of code af heeft. Wanneer die gene code af heeft maakt die persoon een pull request aan en zal er getest en gekeken worden door een teamlid. We streven ernaar om deze week de gehele site werkend te krijgen en alle taken grotendeels af te krijgen.
+
+### Week 3
+In week 3 gaan we vooral aan de slag met de bouw-, integreer- en testfase. We zullen tests uitvoeren op basis van gebruiksvriendelijkheid en onze code zodanig bouwen dat dit gebruiksvriendelijk wordt (waar nodig). Dit zal vooral de week worden van finetuning en dan zullen we tot slot de site integreren op een hostig website. Ook gaan we in deze week ons release candidate presenteren aan Mark Vos (de opdrachtgever) en de opleiding.
+
 ## D.O.D. (Definition Of Done)
 Deze opdracht is done als:
 - [ ]  je hebt gewerkt volgens de verschillende fases van de development-lifecycle
