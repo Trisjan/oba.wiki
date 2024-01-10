@@ -87,7 +87,7 @@ width/height aan image meegeven
 ## Teamcanvas
 We hebben opnieuw een teamcanvas gemaakt om nogmaals in kaart te brengen wat onze normen en waardes zijn als team en waarnaar we zullen streven deze sprint. Met behulp van het team canvas kan je ook zien waar iedereen inmiddels staat en waar ze nog aan moeten werken en dit is goed om te doen zodat je stil kan staan bij materie wat je nog moet finetunen.
 
-<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8b6b9a02-ef21-4b24-ab4d-eaa7f8d65083" width="75%">
+<img width="918" alt="Screenshot 2024-01-10 at 12 45 35" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/87f41d3f-b0e4-44a6-8e16-390081370038">
 
 ## Projectboard
 Wij hebben als team een projectboard gemaakt om hier bij te houden wat de stand van zaken zijn mbt de opdracht. Ook is dit zodat we in de beginfase van de opdracht kunnen zien welke taken er zich vormen en hieruit kunnen we een sprintplanning maken. Dit projectboard is [hier](https://github.com/users/Trisjan/projects/14/views/3) te vinden.
