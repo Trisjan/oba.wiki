@@ -59,6 +59,8 @@
 
 ![WhatsApp Image 2024-01-09 at 14 15 13](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/6f4a6a4e-f4de-43fa-99ac-88683ce41b1d)
 
+Ik heb mijn schetsen gepresenteerd aan mijn teamgenoten. Ik heb op basis van Marks feedback van vorige sprint review een aantal dingen veranderd aan het ontwerp. Ik heb besloten om voor mobiel, de sidebar wat meer buiten beeld te houden. Ook heb ik voor mobiel de sidebar zelf veranderd naar een wat overzichtelijkere nav. Ik heb ook de introtekst op mobiel weggehaald, omdat ik vond dat het de startpagina veel te druk en onoverzichtelijk maakte. Op advies van Duneya heb ik de search en chat op mobiel als twee fixed buttons getekend. Voor desktop besloot ik wel de searchbar altijd in beeld te houden.
+
 </details>
 
 <details>
