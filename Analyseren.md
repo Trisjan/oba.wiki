@@ -62,6 +62,28 @@ Eigenschappen:
 
 Na even checken zagen we dat de OBA gebruik maakt van de 'avenir' font. Deze font kost jammer genoeg geld dus we gebruiken voorlopig nog de 'poppins' font als gratis alternatief.
 
+## Conventies en afspraken
+We hebben als team een aantal code conventies en afspraken binnen het team gemaakt
+
+### Team afspraken
+We hebben de volgende afspraken als team vastgesteld om zo de normen en waarden te waarborgen:
+- (Minimaal) Drie keer per week standup
+- Afwezigheid moet gecommuniceerd worden
+- Aan het einde van de dag bespreken wat er gedaan is en tegen wat je bent aangelopen
+- Geef een duidelijke beschrijving bij je commits
+
+### Code conventies
+We hebben de volgende conventies met elkaar vastgesteld om zo duidelijke en nette code op te leveren:
+- we werken mobile first
+- we houden de zelfde breakpoints aan bij het responsive maken
+- we gaan gebruik maken van custom properties
+- branchbenaming: feature-homepage/navigation
+- javascript: camelCasing
+- html: slim lazy loading gebruiken, altijd alt text en 
+width/height aan image meegeven
+- comments in de code (waar nodig)
+
+
 ## Teamcanvas
 We hebben opnieuw een teamcanvas gemaakt om nogmaals in kaart te brengen wat onze normen en waardes zijn als team en waarnaar we zullen streven deze sprint. Met behulp van het team canvas kan je ook zien waar iedereen inmiddels staat en waar ze nog aan moeten werken en dit is goed om te doen zodat je stil kan staan bij materie wat je nog moet finetunen.
 
