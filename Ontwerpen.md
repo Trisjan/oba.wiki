@@ -9,8 +9,8 @@ Na het schetsen van een lo-fi schets hebben we een hi-fi schets uitgewerkt in fi
 <img width="909" alt="Screenshot 2024-01-09 at 16 02 33" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5e224c88-75a6-4bae-b970-7d1113258558">
 
 ## Kleurkeuze 
-![Screenshot 2024-01-10 at 14 45 13](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/bd1b9c7a-c0ea-4d7a-8d76-318ca3228ca9)
 
+![Screenshot 2024-01-10 at 14 45 13](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/8adc0e15-a208-4178-9535-8f07803eadfe)
 
 # Breakdown schets
 
