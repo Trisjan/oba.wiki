@@ -95,7 +95,7 @@ Wij hebben als team een projectboard gemaakt om hier bij te houden wat de stand 
 ### MoSCoW (Must, Should, Could & Wont)
 We hebben in het projectboard gebruik gemaakt van de MoSCoW om te bepalen welke taken prioriteit hebben en welke minder belangrijk zijn.
 
-<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/c7dbfcbd-6537-4d73-a73e-e6f7eb204f64" width="50%">
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/c7dbfcbd-6537-4d73-a73e-e6f7eb204f64" width="90%">
 
 ### Planningpoker
 Ook hebben wij gebruik gemaakt van planningpoker om te bepalen welke taken behapbaar zijn en welke nog in kleinere taken opgesplitst moeten worden
