@@ -57,6 +57,8 @@
 <details>
 <summary> Ivar </summary>
 
+![WhatsApp Image 2024-01-09 at 14 15 13](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/6f4a6a4e-f4de-43fa-99ac-88683ce41b1d)
+
 </details>
 
 <details>
