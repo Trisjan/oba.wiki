@@ -113,7 +113,7 @@ In week 1 gaan we aan de slag met de analyse en ontwerp fase. We gaan in kaart b
 In week 2 gaan we verder met de bouwfase. In deze week is het van belang dat we zoveel mogelijk bouwen en dit communiceren naar het team wanneer hij/zij vast loopt of code af heeft. Wanneer die gene code af heeft maakt die persoon een pull request aan en zal er getest en gekeken worden door een teamlid. We streven ernaar om deze week de gehele site werkend te krijgen en alle taken grotendeels af te krijgen.
 
 ### Week 3
-In week 3 gaan we vooral aan de slag met de bouw-, integreer- en testfase. We zullen tests uitvoeren op basis van gebruiksvriendelijkheid en onze code zodanig bouwen dat dit gebruiksvriendelijk wordt (waar nodig). Dit zal vooral de week worden van finetuning en dan zullen we tot slot de site integreren op een hostig website. Ook gaan we in deze week ons release candidate presenteren aan Mark Vos (de opdrachtgever) en de opleiding.
+In week 3 gaan we vooral aan de slag met de bouw-, integreer- en testfase. We zullen tests uitvoeren op basis van gebruiksvriendelijkheid en onze code zodanig bouwen dat dit gebruiksvriendelijk wordt (waar nodig). Dit zal vooral de week worden van finetuning en dan zullen we tot slot de site integreren op een hostingwebsite. Ook gaan we in deze week ons release candidate presenteren aan Mark Vos (de opdrachtgever) en de opleiding.
 
 ## D.O.D. (Definition Of Done)
 Deze opdracht is done als:
