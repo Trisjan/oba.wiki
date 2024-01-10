@@ -47,6 +47,7 @@
 <details>
 <summary> Eliza </summary>
 
+![eliza-schets](https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/f22bf2ce-c0ee-4d69-b955-c0a69660db32)
 
 </details>
 
