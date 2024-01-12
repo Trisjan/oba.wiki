@@ -51,5 +51,9 @@ op 11 januari hebben we een standup gehouden en elkaar op de hoogte gehouden wat
 - Ivar: Heeft de tegoed en tellestand component gemaakt die voor de betalingen pagina is en deze zijn nu nog mobile only.
 - Trisjan: Heeft de carousel maar de carousel doet raar wanneer je deze in een component zet want dan is die niet scrollbaar, gaat verder met onderzoeken hoe dit wel kan of het ombouwen van de carousel met andere code.
 
+Trisjan geeft op zaterdag 13 januari een lesje over Hygraph, omdat meerdere teamgenoten hebben aangegeven dat ze het niet begrijpen.
+
+
+
 
 </details>
