@@ -25,3 +25,28 @@ op 9 januari, hebben we als team een checklist opgesteld met de taken die we wil
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/de10db01-f9ef-442b-95c2-6c471f9d3c0e)
 
 </details>
+
+<details>
+<summary> 10-01-2024 </summary>
+
+Op 10 januari, hebben we als team besproken hoe we te werk gaan. We hebben een sprintplanning gemaakt om een overzicht te krijgen wat we van elkaar verwachten en als team naar toe willen gaan. Daarna hebben we een standup gehouden met een docent. Die heeft ons verteld dat we onze aanpak een beetje moeten veranderen. We hadden een taak die te groot was om nu nog erbij te bouwen en dat was de chatbot pop up. We wouden alleen de styling maken maar volgens de docent heb je niks aan een opmaak van een chatbot popup als de chat niet werkt. Deze taak hebben we dus laten vallen en er een Won't have label aan vast gemaakt. Hierna hebben we als team opnieuw gekeken naar de taken en hebben we onze D.O.D. gemaakt want die was te globaal. Vervolgens hebben we gedeeld hoe onze voortgang verloopt per component.
+- Carousel (trisjan) : Moet het nieuwe design nog coderen en responsive maken
+- Ivar: nieuwe component oppakken (Styling van betalingen pagina)
+- Eliza: De layout van de homepagina coderen en ervoor zorgen dat alles straks prima past op de pagina.
+- Duneya: Zoekbutton pop up doet nog onderzoek en gaat verder aan de slag
+- Emona: Is al begonnen met de navigatie en is verschillende code aan het proberen (trial & error)
+
+</details>
+
+<details>
+<summary> 11-01-2024 </summary>
+
+op 11 januari hebben we een standup gehouden en elkaar op de hoogte gehouden wat we deden. Ivar Emona en Trisjan waren fysiek op school en Eliza en Duneya waren remote beschikbaar.
+- Duneya: is momenteel nog bezig met de searchbar en verwacht het vrijdag af te krijgen.
+- Eliza: Heeft het design grotendeels af en maakt aan het einde van de dag een pull request aan om het naar de main te mergen.
+- Emona: Heeft de navigate werken op mobiel en moet nog de styling aanpassen voor de desktop versie.
+- Ivar: Heeft de tegoed en tellestand component gemaakt die voor de betalingen pagina is en deze zijn nu nog mobile only.
+- Trisjan: Heeft de carousel maar de carousel doet raar wanneer je deze in een component zet want dan is die niet scrollbaar, gaat verder met onderzoeken hoe dit wel kan of het ombouwen van de carousel met andere code.
+
+
+</details>
