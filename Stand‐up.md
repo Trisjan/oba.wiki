@@ -36,6 +36,9 @@ Op 10 januari, hebben we als team besproken hoe we te werk gaan. We hebben een s
 - Duneya: Zoekbutton pop up doet nog onderzoek en gaat verder aan de slag
 - Emona: Is al begonnen met de navigatie en is verschillende code aan het proberen (trial & error)
 
+![Foto 12-01-2024 13 10 26](https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/0f0e15a2-4b47-4118-a789-25e17aaeda73)
+
+
 </details>
 
 <details>
