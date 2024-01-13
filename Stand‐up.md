@@ -69,5 +69,7 @@ Trisjan heeft ons eerst een korte rondleiding gegeven in de OBA Hygraph en laten
 Wij hebben hieruit de volgende dingen geleerd:
 * Hoe werkt Hygraph
 * Trisjan heeft kunnen oefenen met presenteren
+* We hebben een error met een img gefixt
+* We hebben een error met de connectie met hygraph gefixt (fout van opzet Trisjan)
 
 </details>
