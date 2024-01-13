@@ -66,5 +66,8 @@ Trisjan heeft ons eerst een korte rondleiding gegeven in de OBA Hygraph en laten
 
 <img width="1250" alt="Screenshot 2024-01-13 at 14 24 33" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/4efe05aa-2879-435b-b5ed-de82a3ca1774">
 
+Wij hebben hieruit de volgende dingen geleerd:
+* Hoe werkt Hygraph
+* Trisjan heeft kunnen oefenen met presenteren
 
 </details>
