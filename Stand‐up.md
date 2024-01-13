@@ -62,7 +62,6 @@ Vandaag heeft Trisjan via onze Discord server een presentatie en live coding geg
 
 <img width="1439" alt="Screenshot 2024-01-13 at 14 05 44" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/6122b266-4e5f-4f9d-8e1c-3fb32f3aeaf7">
 
-Trisjan heeft ons eerst een korte rondleiding gegeven in de OBA Hygraph en laten zien hoe de Hygraph API Playground werkt. 
-
+Trisjan heeft ons eerst een korte rondleiding gegeven in de OBA Hygraph en laten zien hoe de Hygraph API Playground werkt. Vervolgens heeft hij in de code laten zien hoe je de data die in Hygraph moet renderen.
 
 </details>
