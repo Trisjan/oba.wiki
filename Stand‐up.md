@@ -60,8 +60,11 @@ Trisjan geeft op zaterdag 13 januari een lesje over Hygraph, omdat meerdere team
 
 Vandaag heeft Trisjan via onze Discord server een presentatie en live coding gegeven over Hygraph. Wij hadden dit samen gepland, omdat het nog niet voor iedereen duidelijk was hoe Hygraph werkt. 
 
-<img width="1439" alt="Screenshot 2024-01-13 at 14 05 44" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/6122b266-4e5f-4f9d-8e1c-3fb32f3aeaf7">
+<img width="1250" alt="Screenshot 2024-01-13 at 14 05 44" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/6122b266-4e5f-4f9d-8e1c-3fb32f3aeaf7">
 
 Trisjan heeft ons eerst een korte rondleiding gegeven in de OBA Hygraph en laten zien hoe de Hygraph API Playground werkt. Vervolgens heeft hij in de code laten zien hoe je de data die in Hygraph moet renderen.
+
+<img width="1250" alt="Screenshot 2024-01-13 at 14 24 33" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/4efe05aa-2879-435b-b5ed-de82a3ca1774">
+
 
 </details>
