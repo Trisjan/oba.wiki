@@ -71,7 +71,20 @@ Trisjan heeft ons eerst een korte rondleiding gegeven in de OBA Hygraph en laten
 Wij hebben hieruit de volgende dingen geleerd:
 * Hoe werkt Hygraph
 * Trisjan heeft kunnen oefenen met presenteren
+* Tips en tops gekregen van teamgenoten over mijn presenteer skills
 * We hebben een error met een img gefixt
 * We hebben een error met de connectie met hygraph gefixt (fout van opzet Trisjan)
+* Hoe je troubleshoot / een error fixt
+
+Tips en tops Trisjan presenteren:
+**TIPS**
+* Wat rustiger praten
+* Niet zo onzeker overkomen
+* Tijdens live coden misschien comments schrijven tijdens het coderen
+
+**TOPS**
+* Goed dat ik het aan bood om te doen aan teamleden
+* Was goed te verstaan (volume)
+* Goede samenhang door middel van de powerpoint
 
 </details>
