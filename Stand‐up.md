@@ -95,6 +95,8 @@ Tips en tops Trisjan presenteren:
 ## Standup bij de OBA
 ![IMG_0731 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1eb9ebd1-3357-402d-810a-0b9a9372a79e)
 
+We hebben vandaag een hele hoop feedback van Mark gekregen. Een groot deel waren stylingstips die we snel kunnen toepassen, maar een ander deel van de feedback was wat zwaarder. Hij had bijvoorbeeld bedacht dat we een hele nieuwe pagina kunnen maken om zoekresultaten in te laden. Ook had hij daarbovenop bedacht om een detailpagina te maken voor als je op een van deze resultaten klikt. Dit zijn natuurlijk goede toevoegingen aan de site, maar ze zijn wel erg dicht op de deadline. We moeten goed met elkaar kijken of we alles in de planning kunnen passen en hoe we sommige taken prioriteren.
+
 ## Feedback die we meekregen
 
 ### Carousel
