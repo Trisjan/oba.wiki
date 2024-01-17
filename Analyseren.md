@@ -12,6 +12,26 @@ Verder zijn we als team gaan kijken naar de gedragscriteria's en wat we kunnen a
 <img width="30%" alt="Schermafbeelding 2024-01-09 om 12 27 28" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/df06b7a7-0799-4d0b-b745-799009b97485">
 <img width="30%" alt="Schermafbeelding 2024-01-09 om 12 27 28" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/fdce4144-e29a-4547-af41-983318b6624c">
 
+## Feedback vorige sprint
+### Emona
+* 1 vraag per actie
+* Stipjes om te zien waar je bent
+* Belangrijke woorden dikgedrukt
+* Geen rood
+ 
+### Ivar
+* Waarom niet op de home/elke pagina
+* Zoekfunctie
+* als boek niet bestaat, mogelijkheid om toe te voegen (wtf)
+* deposito en tegoed kan 1 worden
+* tellerstand en activiteiten mogen samen
+ 
+### Trisjan
+* Less is more
+* Hovereffect minder druk/rood
+* Met rood spelen voor boeken die niet verlengbaar zijn
+* Uitleengeschiedenis: ook spelen met kleur en icoontjes, aantal 
+
 ## Wat is de opdracht?
 > "Op naar de release candidate voor jouw opdrachtgever. Ontwerp en ontwikkel een complexe, gebruiksvriendelijke en interactieve webapplicatie op basis van een bestaande api of een zelf in te richten headless CMS."
 
