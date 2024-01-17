@@ -60,6 +60,8 @@ Trisjan geeft op zaterdag 13 januari een lesje over Hygraph, omdat meerdere team
 <details>
 <summary> 13-01-2024: <b>Trisjan's Hygraph 101<b>📝 </summary>
 
+## Trisjan's Hygraph 101
+
 Vandaag heeft Trisjan via onze Discord server een presentatie en live coding gegeven over Hygraph. Wij hadden dit samen gepland, omdat het nog niet voor iedereen duidelijk was hoe Hygraph werkt. 
 
 <img width="1250" alt="Screenshot 2024-01-13 at 14 05 44" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/6122b266-4e5f-4f9d-8e1c-3fb32f3aeaf7">
