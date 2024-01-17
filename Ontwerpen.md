@@ -22,3 +22,15 @@ Na het schetsen van een lo-fi schets hebben we een hi-fi schets uitgewerkt in fi
 
 
 # Atomic design
+
+## The Navigation component
+**Emona's** taak was de navigatie component. Als team waren wij tevreden met ons eindontwerp, maar Mark Vos (de opdrachtgever) kwam nog met wat feedback. Dit is gelukt aan te passen en weer te kunnen presenteren aan de opdrachtgever. 
+<img width="1035" alt="Schermafbeelding 2024-01-17 om 13 59 38" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/4908ef8a-8f86-4b6a-8480-3558abf397c9">
+
+Hieronder vind je dan de varianten. 
+<img width="1042" alt="Schermafbeelding 2024-01-17 om 14 00 04" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/1bd3d163-8df2-49c3-b098-393dad236cc7">
+
+Mark Vos was erg positief met de navigatie oplossingsrichting.
+
+<img width="233" alt="Schermafbeelding 2024-01-17 om 14 01 27" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/a1e8989d-4f36-46f1-855f-5d8b535e9252">
+
