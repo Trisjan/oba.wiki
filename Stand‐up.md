@@ -91,8 +91,73 @@ Tips en tops Trisjan presenteren:
 
 <details>
 <summary> 16-01-24: Standup met de opdrachtgever </summary>
-![IMG_0734 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1d448a68-f0ac-4245-b443-ebc942797d97)
+
+## Standup bij de OBA
 ![IMG_0731 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1eb9ebd1-3357-402d-810a-0b9a9372a79e)
+
+## Feedback die we meekregen
+
+### Carousel
+
+Animatie subtieler is goed – het blauw is te hard, pak een lichtere/zachtere versie van blauw – op de homepage alleen een plaatje bij card.
+
+Maak meer ruimte voor de carousel op de section, net als op het design.
+
+Carousel links en rechts van tekst afwisselen op homepage.
+
+Carousel scrollbar verstoppen en klikbaar maken. (aantal boeken aangeven misschien)
+
+
+### Homepage
+
+Plaatjes in het logo weghalen/ heel subtiel houden.
+
+Kleur is goed!
+
+
+### Tabel
+
+‘image’ weghalen en alleen het plaatje laten zien.
+
+
+### Uitleningen
+
+Alleen plaatje voldoende.
+
+In plaats van titel inleverdatum zetten.
+
+Langer dan een week datum, (korter dan een week resterende dagen)
+
+
+### Navigatie
+
+Menu alles naar beneden duwen, zodat je de rest van de pagina kan blijven gebruiken met het menu open.
+
+
+### Zoeken
+
+Icoontje is wel duidelijk
+
+Zoekknop bij navigatie in plaats van in een andere hoekje van het scherm
+Resultaten zien bij het zoeken is goed
+
+Zoeken en chatten worden samen één
+
+Maak een resultatenpagina voor mensen die niet heel specifiek zoeken
+
+Functie om op deze pagina te filteren op type zoals films en boeken
+
+Chatknop weg!! 
+
+
+
+
+
+
+## OBA api koppelen aan onze website
+![IMG_0734 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1d448a68-f0ac-4245-b443-ebc942797d97)
+
+
 
 
 </details>
