@@ -51,9 +51,6 @@
 
 </details>
 
-
-# Bouwfase
-
 # Presentaties 
 <details>
 <summary> Ivar </summary>
