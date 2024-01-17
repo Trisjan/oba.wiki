@@ -8,6 +8,10 @@ Na het schetsen van een lo-fi schets hebben we een hi-fi schets uitgewerkt in fi
 
 <img width="909" alt="Screenshot 2024-01-09 at 16 02 33" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5e224c88-75a6-4bae-b970-7d1113258558">
 
+## Feedback van carrousel opnieuw ontworpen (Trisjan)
+Ik heb een nieuwe schets gemaakt na de feedback die ik heb gekregen van de vorige sprint
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/dc20e324-c877-433b-aa13-ecc8a9af7af0)
+
 ## Kleurkeuze 
 
 <img width="1015" alt="Screenshot 2024-01-10 at 14 46 56" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/4ddb1b19-c817-41ad-aa62-e3173d164729">
