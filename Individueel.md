@@ -65,6 +65,7 @@ Hij had de volgende feedback voor mij:
 -deposito en tegoed kan 1 worden
 -tellerstand en activiteiten mogen samen
 
+### Ontwerpkeuzes
 We richtten ons eerst op de homepage en we schetsten onze ideeën:
 Ik heb besloten om voor mobiel, de sidebar wat meer buiten beeld te houden. Ook heb ik voor mobiel de sidebar zelf veranderd naar een wat overzichtelijkere nav. Ik heb ook de introtekst op mobiel weggehaald, omdat ik vond dat het de startpagina veel te druk en onoverzichtelijk maakte. Op advies van Duneya heb ik de search en chat op mobiel als twee fixed buttons getekend. Voor desktop besloot ik wel de searchbar altijd in beeld te houden.
 
