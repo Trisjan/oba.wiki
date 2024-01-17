@@ -149,15 +149,9 @@ Functie om op deze pagina te filteren op type zoals films en boeken
 
 Chatknop weg!! 
 
-
-
-
-
-
 ## OBA api koppelen aan onze website
 ![IMG_0734 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1d448a68-f0ac-4245-b443-ebc942797d97)
 
-
-
+We hebben van Mark extra materiaal gekregen om de API te laten werken. Het kostte ons een middag, maar na deze dag hebben we succesvol boeken ingeladen uit de OBA-api.
 
 </details>
