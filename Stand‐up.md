@@ -101,57 +101,52 @@ We hebben vandaag een hele hoop feedback van Mark gekregen. Een groot deel waren
 
 ## Feedback die we meekregen
 
-### Carousel
+### Carousel (Trisjan)
 
-Animatie subtieler is goed – het blauw is te hard, pak een lichtere/zachtere versie van blauw – op de homepage alleen een plaatje bij card.
+* Animatie subtieler is goed – het blauw is te hard, pak een lichtere/zachtere versie van blauw – op de homepage alleen een plaatje bij card.
 
-Maak meer ruimte voor de carousel op de section, net als op het design.
+* Maak meer ruimte voor de carousel op de section, net als op het design.
 
-Carousel links en rechts van tekst afwisselen op homepage.
+* Carousel links en rechts van tekst afwisselen op homepage.
 
-Carousel scrollbar verstoppen en klikbaar maken. (aantal boeken aangeven misschien)
+* Carousel scrollbar verstoppen en klikbaar maken. (aantal boeken aangeven misschien)
 
 
 ### Homepage
 
-Plaatjes in het logo weghalen/ heel subtiel houden.
+* Plaatjes in het logo weghalen/ heel subtiel houden.
 
-Kleur is goed!
+* Kleur is goed!
 
 
 ### Tabel
 
-‘image’ weghalen en alleen het plaatje laten zien.
+* ‘image’ weghalen en alleen het plaatje laten zien.
 
 
 ### Uitleningen
 
-Alleen plaatje voldoende.
+* Alleen plaatje voldoende.
 
-In plaats van titel inleverdatum zetten.
+* In plaats van titel inleverdatum zetten.
 
-Langer dan een week datum, (korter dan een week resterende dagen)
+* Langer dan een week datum, (korter dan een week resterende dagen)
 
 
 ### Navigatie
 
-Menu alles naar beneden duwen, zodat je de rest van de pagina kan blijven gebruiken met het menu open.
+* Menu alles naar beneden duwen, zodat je de rest van de pagina kan blijven gebruiken met het menu open.
 
 
 ### Zoeken
 
-Icoontje is wel duidelijk
-
-Zoekknop bij navigatie in plaats van in een andere hoekje van het scherm
-Resultaten zien bij het zoeken is goed
-
-Zoeken en chatten worden samen één
-
-Maak een resultatenpagina voor mensen die niet heel specifiek zoeken
-
-Functie om op deze pagina te filteren op type zoals films en boeken
-
-Chatknop weg!! 
+* Icoontje is wel duidelijk
+* Zoekknop bij navigatie in plaats van in een andere hoekje van het scherm
+* Resultaten zien bij het zoeken is goed
+* Zoeken en chatten worden samen één
+* Maak een resultatenpagina voor mensen die niet heel specifiek zoeken
+* Functie om op deze pagina te filteren op type zoals films en boeken
+* Chatknop weg!! 
 
 ## OBA api koppelen aan onze website
 ![IMG_0734 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1d448a68-f0ac-4245-b443-ebc942797d97)
