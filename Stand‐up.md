@@ -88,3 +88,11 @@ Tips en tops Trisjan presenteren:
 * Goede samenhang door middel van de powerpoint
 
 </details>
+
+<details>
+<summary> 16-01-24: Standup met de opdrachtgever </summary>
+![IMG_0734 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1d448a68-f0ac-4245-b443-ebc942797d97)
+![IMG_0731 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/1eb9ebd1-3357-402d-810a-0b9a9372a79e)
+
+
+</details>
