@@ -99,7 +99,10 @@ Tips en tops Trisjan presenteren:
 
 We hebben vandaag een hele hoop feedback van Mark gekregen. Een groot deel waren stylingstips die we snel kunnen toepassen, maar een ander deel van de feedback was wat zwaarder. Hij had bijvoorbeeld bedacht dat we een hele nieuwe pagina kunnen maken om zoekresultaten in te laden. Ook had hij daarbovenop bedacht om een detailpagina te maken voor als je op een van deze resultaten klikt. Dit zijn natuurlijk goede toevoegingen aan de site, maar ze zijn wel erg dicht op de deadline. We moeten goed met elkaar kijken of we alles in de planning kunnen passen en hoe we sommige taken prioriteren.
 
+### Snelle schets van Mark over de homepage
 ![IMG_0732 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/947f41bf-0b4c-46ce-9e75-a5563a5e1a2b)
+
+### Schets van Emona om alle pagina's van de site in beeld te krijgen
 ![IMG_0733 (convert io)](https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/d1e60201-fcaa-4a06-bfc9-9d2a10ed6c45)
 
 ## Feedback die we meekregen
