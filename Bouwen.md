@@ -70,5 +70,43 @@ Om deze data te renderen op de site moest ik de juiste array aanspreken om daar 
 </section>
 
 ```
+### Zoek functie
+
+In de bouwfase van de code heb ik de volgende functies geïmplementeerd:
+
+```JS
+export let cardData;
+let value = '';
+let error = '';
+let showDialog = false;
+
+function openDialog() {
+  showDialog = true;
+}
+
+function closeDialog() {
+  showDialog = false;
+  error = '';
+}
+
+function submitted(event) {
+  event.preventDefault();
+
+  // Filter de cardData op basis van de zoekwaarde
+  const searchValue = value.toLowerCase();
+  const filteredCards = Object.values(cardData).filter(card => card.title.toLowerCase().indexOf(searchValue) !== -1);
+
+  if (filteredCards.length === 0) {
+    // Als er geen overeenkomende resultaten zijn, toon een foutmelding
+    error = 'Geen resultaten gevonden';
+  } else {
+    // Werk de cardData bij met de gefilterde resultaten en reset de foutmelding
+    cardData = filteredCards;
+    error = '';
+  }
+}
+```
+
+Deze code is ontstaan ​​naar aanleiding van een tip van Krijn. In eerste instantie was ik bezig met een oude methode waarbij de pop-up uit de DOM werd verwijderd en bij een klik opnieuw werd weergegeven. Echter, deze benadering bleek iets complexer. Met de nieuwe implementatie, geïnspireerd door de informatie op [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog), is het nu eenvoudiger om de dialoogbox te beheren. Deze methode maakt het mogelijk om de weergave te regelen en zoekresultaten te filteren, wat resulteert in een meer gestructureerde en gebruiksvriendelijke code.
 
 
