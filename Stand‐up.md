@@ -160,3 +160,44 @@ We hebben vandaag een hele hoop feedback van Mark gekregen. Een groot deel waren
 We hebben van Mark extra materiaal gekregen om de API te laten werken. Het kostte ons een middag, maar na deze dag hebben we succesvol boeken ingeladen uit de OBA-api.
 
 </details>
+
+<details>
+<summary> Kampvuursessie </summary>
+
+## Kampvuursessie
+
+## Trisjan
+### Draagt verantwoording voor eigen resultaten
+* Wat is jouw verantwoordelijkheid?
+De carrousel en card component
+
+* Wat zijn jouw resultaten
+De carrousel is af en de cards waren ook af alleen moest die aangepast worden op basis van feedback uit de middentijdse feedback. Deze hebben we opnieuw opgepakt als team
+
+* Merken teamgenoten dat jij hiermee bezig bent?
+Ja, met standups vertel ik waar ik mee bezig ben en hoever ik ben en of ik hulp nodig heb.
+
+* Hoe leg je bewijslast vast?
+In het projectboard en met het team de standups in de wiki vast te leggen
+
+### Benoemt teamresultaten
+* Wat zijn volgens jou onze teamresultaten?
+Teamsresultaten betekend voor mij dat het de taken zijn die we onderling hebben onderverdeeld en dat deze af zijn.
+
+* Merk je dat teamgenoten de teamresultaten benoemen?
+Ja, tijdens standups verteld iedereen wat hij of zij gedaan heeft
+
+* Hoe leg je bewijslast vast?
+Ik leg bewijslast vast door het in de standups mee te nemen in onze wiki
+
+### Informeert belanghebbenden over de voortgang
+* Merk je dat teamgenoten belanghebbenden informeren?
+Ja, we hebben een tussentijdse code/design review gehad met de opdrachtgever. Hierbij heb ik ook mijn live code gepresenteerd.
+
+* Hoe leg je bewijslast vast?
+Ik leg bewijslast vast door dit te documenteren in de wiki en de feedback op te schrijven
+
+* Wie zijn volgens jou de belanghebbenden 
+De belanghebbenden zijn de opdrachtgever, docenten, de teamleden (mijn team) en de eindgebruikers
+
+</details>
