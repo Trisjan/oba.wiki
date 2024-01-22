@@ -44,7 +44,7 @@ Ik had eerst voor het tabel de afbeelding van het boek er ook bij staan (zie afb
 
 <img width="1350" alt="Screenshot 2024-01-22 at 16 53 20" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/25630935-aabb-423f-b385-d8ee2e140645">
 
-Ik heb dit uiteindelijk eruit gehaald om de volgende reden:
+**Ik heb dit uiteindelijk eruit gehaald om de volgende reden:**
 
 * De afbeelding is heel klein in het tabel, dit zorgt ervoor dat de afbeelding best onduidelijk word. Ik heb op mijn vorige studie (mediavormgeving) geleerd dat als je iets verkleind hebt en het onduidelijk word het eigenlijk niet meer nodig is om het te houden.
 
