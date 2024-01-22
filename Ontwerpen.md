@@ -38,3 +38,17 @@ Mark Vos was erg positief met de navigatie oplossingsrichting.
 
 <img width="233" alt="Schermafbeelding 2024-01-17 om 14 01 27" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/a1e8989d-4f36-46f1-855f-5d8b535e9252">
 
+### Tabel Figma Ontwerp (Eliza)
+
+Ik had eerst voor het tabel de afbeelding van het boek er ook bij staan (zie afbeelding hieronder). 
+
+<img width="1350" alt="Screenshot 2024-01-22 at 16 53 20" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/25630935-aabb-423f-b385-d8ee2e140645">
+
+Ik heb dit uiteindelijk eruit gehaald om de volgende reden:
+
+* De afbeelding is heel klein in het tabel, dit zorgt ervoor dat de afbeelding best onduidelijk word. Ik heb op mijn vorige studie (mediavormgeving) geleerd dat als je iets verkleind hebt en het onduidelijk word het eigenlijk niet meer nodig is om het te houden.
+
+De nieuwe versie van het tabel ziet er dan zo uit:
+
+<img width="1350" alt="Screenshot 2024-01-22 at 16 55 36" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/106411511/3f839b3c-55fc-4f44-adc9-af7b85f461bd">
+
