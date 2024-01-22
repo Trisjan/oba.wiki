@@ -218,4 +218,10 @@ De belanghebbenden zijn de opdrachtgever, docenten, de teamleden (mijn team) en 
 
 * Ik ben vrijwel altijd aanwezig ook bij de standups met opdrachtgever.
 
+## Duneya 
+
+Tijdens ons teamoverleg heb ik gevraagd om feedback over mijn eigen resultaten en het team. Het team waardeerde mijn leiderschap en merkte op dat mijn code schoon en netjes is, wat bijdraagt aan de algemene teamresultaten. Mijn actieve rol in het team, vooral toen ik recentelijk de leiding nam, werd positief beoordeeld. Ze waardeerden ook dat ik niet bang ben om feedback aan teamleiders te geven.
+
+Opvallend was het advies om niet op woensdag te werken vanwege drukte in de middag. Ik heb dit serieus genomen en besloten aankomende woensdag vrij te nemen om de efficiëntie te verbeteren. Dit laat zien dat ik verantwoordelijkheid neem voor mijn resultaten, teamresultaten benoem en belanghebbenden informeer over mijn planning.
+
 </details>
