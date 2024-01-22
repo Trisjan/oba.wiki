@@ -166,7 +166,7 @@ We hebben van Mark extra materiaal gekregen om de API te laten werken. Het kostt
 <details>
 <summary> Kampvuursessie </summary>
 
-## Kampvuursessie
+## 22-01-2024 Kampvuursessie
 
 ## Trisjan
 ### Draagt verantwoording voor eigen resultaten
