@@ -202,4 +202,20 @@ Ik leg bewijslast vast door dit te documenteren in de wiki en de feedback op te 
 * Wie zijn volgens jou de belanghebbenden 
 De belanghebbenden zijn de opdrachtgever, docenten, de teamleden (mijn team) en de eindgebruikers
 
+## Ivar
+
+### Tips
+
+* We hebben in onze wiki een gedeelte waar we standups bijhouden. Ik heb als feedback gekregen dat ik hier meer in kon zetten over wat mijn resultaten waren die dag. Ik heb hier inderdaad erg weinig over gedocumtenteerd.
+
+* Ook had ik als tip ontvangen dat ik wat meer moest communiceren over hoe ik er voor stond. Dit deed ik wel bij sommige teamleden, maar niet bij iedereen. Achteraf klopt dit helemaal en kan ik hier wat meer aan werken.
+
+### Tops
+
+* Ik ga door tot ik mijn taak helemaal af heb.
+
+* Ik informeer teamgenoten over de voortgang van het gehele project (ik hield ook het projectboard vaak bij).
+
+* Ik ben vrijwel altijd aanwezig ook bij de standups met opdrachtgever.
+
 </details>
