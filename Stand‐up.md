@@ -164,7 +164,7 @@ We hebben van Mark extra materiaal gekregen om de API te laten werken. Het kostt
 # Week 3
 
 <details>
-<summary> Kampvuursessie </summary>
+<summary> 22-01-2024: Kampvuursessie </summary>
 
 ## 22-01-2024 Kampvuursessie
 
@@ -224,4 +224,46 @@ Tijdens ons teamoverleg heb ik gevraagd om feedback over mijn eigen resultaten e
 
 Opvallend was het advies om niet op woensdag te werken vanwege drukte in de middag. Ik heb dit serieus genomen en besloten aankomende woensdag vrij te nemen om de efficiëntie te verbeteren. Dit laat zien dat ik verantwoordelijkheid neem voor mijn resultaten, teamresultaten benoem en belanghebbenden informeer over mijn planning.
 
+</details>
+
+<details>
+<summary> 23-01-2024: Code/design review </summary>
+
+![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/7b92187b-b9ef-413e-b4ea-8d4ad820b6b6)
+
+Op de dag van Dinsdag 23-01 hebben wij als team de laatste code/design review gehad met de opdrachtgever. Hier hebben wij onze feedback van de vorige review gepresenteerd. Daarnaast hebben we doorgevraagd of deze nu er goed uit zien. Deze review hebben we online gehad. We hebben de Uitleningen pagina, betalingen pagina, home pagina, resultatenpagina, searchbar en navigationbar besproken.
+
+Uit deze review hebben we de volgende feedback gekregen:
+
+## Homepage
+* Ziet er goed en strak uit
+* ER moet een state tussen op de mobile versie
+* Starten als default state dat de search de input nog niet zichtbaar is en als je op de search drukt dat die input zichtbaar wordt
+* En de search mag naar rechts zodat er ruimte zit
+* We moeten kijken naar de rctx protocol
+
+
+## Nav & search
+* Achtergrond transparant(er) maken
+* Zoek dezelfde achtergrondkleur
+* uitlijnen van de search en hamburger
+* Van sluiten een kruisje maken
+* Toon meer button naast de vergrootglas plaatsen
+* Realtime zoekresultaten
+
+
+## Betalingenpagina
+* Kijk naar de knoppen, of ze overeen komen op dr homepagina. Qua hierarchie
+* Tellerstand klikbaar maken naar de bijbehorende pagina.
+* Super goed uiterlijk
+
+## Uitleningen
+* title op de cover zijn bold dus de titels bij de table ook bold.
+* scrollbar -> pijltjes
+
+Belangrijk:
+* Zoeklabels aanpassen
+
+Minder:
+* Pijltjes carousel
 </details>
