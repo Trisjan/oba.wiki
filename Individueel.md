@@ -100,3 +100,27 @@ Tijdens de ontwerpfase heb ik mijn eigen idee geschetst voor de Homepage. Ik heb
 
 
 </details>
+
+# Code/design review
+<details>
+<summary> Trisjan </summary>
+
+## Presentatie van feedback week 1
+Tijdens de tussentijdse code design review heb ik mijn feedback gepresenteerd. Hierbij heb ik mijn laptop aangesloten aan het scherm in OBA en heb ik verteld dat ik gewerkt heb aan de Carrousel en Tabel. Ik wilde weten of dit goed was met de feedback die ik van hem heb gewerkt zodat ik een bevestiging krijg vanuit de opdrachtgever. Ik heb de volgende dingen aan hem gevraagd bij de presentatie:
+* Is de feedback goed verwerkt?
+* Is dit wat qua vormgeving wat u verwacht heeft?
+* Is deze hover nu nog duidelijk genoeg of is het te minimaal?
+* Heeft de tabel de juiste informatie voor de eindgebruiker?
+
+De kaart was niet goed dus toen vroeg ik het volgende:
+* Dus de kleur achter de kaarten mogen weg?
+* Welke info mag er nog op blijven?
+
+Uit deze vragen heb ik de volgende feedback genoteerd:
+> Is de feedback goed verwerkt
+De kaarten zijn te hard. De kleur blauw is niet comfortabel voor het oog.
+
+> Is dit wat qua vormgeving wat u verwacht heeft?
+Ja, de tabel ziet er goed uit maar de kaarten mogen zonder kleur en alleen de image mag als kaart ingeladen worden.
+
+</details>
