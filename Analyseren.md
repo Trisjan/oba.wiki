@@ -12,7 +12,7 @@ Verder zijn we als team gaan kijken naar de gedragscriteria's en wat we kunnen a
 <img width="30%" alt="Schermafbeelding 2024-01-09 om 12 27 28" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/df06b7a7-0799-4d0b-b745-799009b97485">
 <img width="30%" alt="Schermafbeelding 2024-01-09 om 12 27 28" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/fdce4144-e29a-4547-af41-983318b6624c">
 
-## Feedback vorige sprint
+## Feedback vorige sprint van de opdrachtgever (Mark Vos)
 ### Emona
 * 1 vraag per actie
 * Stipjes om te zien waar je bent
@@ -27,10 +27,10 @@ Verder zijn we als team gaan kijken naar de gedragscriteria's en wat we kunnen a
 * tellerstand en activiteiten mogen samen
  
 ### Trisjan
-* Less is more
-* Hovereffect minder druk/rood
-* Met rood spelen voor boeken die niet verlengbaar zijn
-* Uitleengeschiedenis: ook spelen met kleur en icoontjes, aantal 
+* Less is more (Graag minder informatie, deze is nu nog te druk en het zou beter zijn als je gaat prioriteren welke info belangrijk is zodat je kan gaan minderen in info op de kaarten en tabel)
+* Hovereffect minder druk/rood (Probeer met andere kleuren te spelen, rood geeft de onjuiste gedachte mee aan de eindgebruiker)
+* Met rood spelen voor boeken die niet verlengbaar zijn. (Geef boeken die bijna verlopen een kleur die erbij past. Denk aan rood als deze verlopen is of oranje als deze bijna ingeleverd moet worden)
+* Uitleengeschiedenis: ook spelen met kleur en icoontjes. (probeer de kleur rood te vermijden. Rood hoort bij oba maar is niet de juiste kleur bij vele handelingen op onze website).
 
 ## Wat is de opdracht?
 > "Op naar de release candidate voor jouw opdrachtgever. Ontwerp en ontwikkel een complexe, gebruiksvriendelijke en interactieve webapplicatie op basis van een bestaande api of een zelf in te richten headless CMS."
