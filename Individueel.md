@@ -118,9 +118,26 @@ De kaart was niet goed dus toen vroeg ik het volgende:
 
 Uit deze vragen heb ik de volgende feedback genoteerd:
 > Is de feedback goed verwerkt
+
 De kaarten zijn te hard. De kleur blauw is niet comfortabel voor het oog.
 
 > Is dit wat qua vormgeving wat u verwacht heeft?
-Ja, de tabel ziet er goed uit maar de kaarten mogen zonder kleur en alleen de image mag als kaart ingeladen worden.
 
+Ja, de tabel ziet er goed uit maar de kaarten mogen zonder kleur en alleen de image mag als kaart ingeladen worden. Ik vind de kleur blauw te hard voor het oog.
+
+> Is deze hover nu nog duidelijk genoeg of is het te minimaal?
+
+De hover ziet er beter uit, de vorige hover was te heftig voor het oog maar deze is lekker subtiel
+
+> Heeft de tabel de juiste informatie voor de eindgebruiker?
+
+Ja de tabel ziet er nu veel overzichtelijker uit en de juiste en nuttige informatie staat er nu in.
+
+> Dus de kleur achter de kaarten mogen weg?
+
+Ja, maak het alleen zo dat de image wordt ingeladen en geen kleur achter de card.
+
+> Welke info mag erop blijven?
+
+De titel en image zijn het belangrijkst. Als er ruimte is voor meer zie ik graag het nieuwe ontwerp tegemoet. Het liefst niet te druk maken anders is het niet aantrekkelijk voor het oog.
 </details>
