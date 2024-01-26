@@ -11,6 +11,10 @@ Uit de color contrast analyser hebben we de volgende test resultaten gekregen
 
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8fb6d32c-c561-42fc-ae27-35bc1b7ad343" width="40%">
 
+<img width="477" alt="Screenshot 2024-01-26 at 12 40 11" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5f4f3cdb-ca1f-4700-8a74-4bb9bfadeb9e">
+<img width="694" alt="Screenshot 2024-01-26 at 12 34 42" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/eb355478-c3d9-4e7f-9fc2-c50a2dca9138">
+
+
 ## Eindresultaat testen 
 Tijdens de testfase van ons project hebben we feedback ontvangen van twee klasgenoten, wat echt waardevol was voor de ontwikkeling van onze applicatie. Ze deelden opmerkingen over de ruimte en netheid van de interface, en we waardeerden hun inzichten enorm.
 
