@@ -1,6 +1,33 @@
 ## Atomic design
+``` svelte
+// Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
+// Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
+// Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
+export { default as LinkButton } from './atoms/linkButton.svelte';
+export { default as Button } from './atoms/button.svelte';
 
-<img width="651" alt="Screenshot 2024-01-26 at 10 18 02" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/a1f68821-12c1-4339-ac38-45c77e39089c">
+// Hier export je alle molecules ------------------------------------------------------------------------------------------------------------
+// Hier export je alle molecules ------------------------------------------------------------------------------------------------------------
+// Hier export je alle molecules ------------------------------------------------------------------------------------------------------------
+export { default as Search } from './molecules/search.svelte';
+export { default as Card } from './molecules/card.svelte';
+export { default as ReservationCard } from './molecules/reservationCard.svelte';
+export { default as Table } from './molecules/table.svelte';
+export { default as Nav } from './molecules/nav.svelte';
+export { default as Footer } from './molecules/footer.svelte';
+
+// Hier export je alle organisms ------------------------------------------------------------------------------------------------------------
+// Hier export je alle organisms ------------------------------------------------------------------------------------------------------------
+// Hier export je alle organisms ------------------------------------------------------------------------------------------------------------
+export { default as SmallCarrousel } from './organisms/smallCarrousel.svelte';
+
+// Hier export je alle assets ---------------------------------------------------------------------------------------------------------------
+// Hier export je alle assets ---------------------------------------------------------------------------------------------------------------
+// Hier export je alle assets ---------------------------------------------------------------------------------------------------------------
+export { default as Logo } from './assets/oba-logo.webp';
+export { default as Searchsvg } from './assets/search.svg';
+```
+We hebben gebruik gemaakt van de atomic design om zo componenten te kunnen gebruiken in onze website. Door de atomic design te gebruiken kan je een hiërarchie vormen in components. Door de atomic design te gebruiken kunnen we het exporteren in de index.js. Daardoor hoeven we niet elke keer elke component in de pages importeren en de gehele route van de componenten apart definiëren.
 
 ## Betalingen
 We hebben als team geen echte of dummydata van betalingen gekregen van de opdrachtgever. Dat betekende dat we op een andere manier aan persoonlijke data moesten komen om die zoals op echte websites dynamisch in te laden. Dit deden we uiteindelijk met hygraph, omdat we dit toch al zouden gebruiken. Ik heb voor alle components een aparte schema aangemaakt en er vervolgens content voor ingevuld.
