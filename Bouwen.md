@@ -151,7 +151,7 @@ De leeslijstpagina bestaat uit 3 detail elementen, zodat we per categorie de med
 
 ## Uitleningen
 
-Deze pagina is een combinatie van de homepage en de betalingspagina.
+Deze pagina is een combinatie van de homepage en de betalingspagina. 
 
 ## Reserveringen
 
@@ -165,5 +165,5 @@ Deze pagina is gebaseerd op de leeslijstpagina en bestaat dus ook uit cards. Om 
 {/if}
 ```
 
-Ik heb ervoor gekozen om de tekst (beschikbaarheid) zwart te houden, zodat het op de groene en rode kleur alsnog goed te lezen is.
+Ik heb ervoor gekozen om de tekst (beschikbaarheid) zwart te houden, zodat het op de groene en rode kleur alsnog goed te lezen is. 
 
