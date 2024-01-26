@@ -238,29 +238,7 @@ Kort samengevat, deze code is een stukje JavaScript dat zoekt naar bibliotheekin
     </article>
 </section>
 
-<!-- Sectie met recente e-boekenleeslijst -->
-<section>   
-    <article class="readinglist-text">  
-        <!-- Titel en tekst van de recente e-boekenleeslijst -->
-        <h2>Jouw recente leeslijst: <span>e-boeken<span></h2>
-        <p>{homepage[2].homepageText}</p>
 
-        <!-- Knop om de leeslijst te bekijken -->
-        <LinkButton buttonText="Bekijk Leeslijst" buttonLink="/leeslijst"/>
-    </article>
-
-    <article class="carousel">
-        <!-- Loop door de eerste 5 resultaten van de e-boeken API en toon kaarten -->
-        {#each data.apiEBooks.results.slice(0, 5) as book}
-            <Card 
-                bookAuthor={book.authors}
-                bookTitle={book.titles}
-                bookUrl={book.coverimages}
-                bookDetailLink={book.detailLink}
-            />
-        {/each}
-    </article>
-</section>
 ```
 
 Dingen die zijn toegevoegd om de code leesbaar te maken:
