@@ -139,6 +139,52 @@ function submitted(event) {
 
 Deze code is ontstaan ​​naar aanleiding van een tip van Krijn. In eerste instantie was ik bezig met een oude methode waarbij de pop-up uit de DOM werd verwijderd en bij een klik opnieuw werd weergegeven. Echter, deze benadering bleek iets complexer. Met de nieuwe implementatie, geïnspireerd door de informatie op [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog), is het nu eenvoudiger om de dialoogbox te beheren. Deze methode maakt het mogelijk om de weergave te regelen en zoekresultaten te filteren, wat resulteert in een meer gestructureerde en gebruiksvriendelijke code.
 
+```javascript
+// Importeer de openbare API-sleutel van een externe locatie
+import { PUBLIC_API_KEY } from '$env/static/public';
+
+// Maak een functie genaamd 'load' die zoekresultaten ophaalt
+export async function load({ params }) {
+    // Haal het zoekterm uit de parameters
+    const { zoekresultaten } = params;
+
+    // Haal de openbare API-sleutel op
+    const publicKey = PUBLIC_API_KEY;
+
+    // Definieer de basis-URL voor de API
+    const urlBase = 'https://zoeken.oba.nl/api/v1/';
+
+    // Definieer delen van de URL voor het zoekverzoek
+    const urlQuery = '?q=';
+    const urlKey = `&authorization=${publicKey}`;
+    const urlSearch = 'search/';
+    const urlOutput = '&refine=true&output=json';
+
+    // Stel de standaard URL voor het zoekverzoek samen
+    const defaultUrlSearch = urlBase + urlSearch + urlQuery + zoekresultaten + urlKey + urlOutput;
+
+    // Doe een fetch-verzoek naar de samengestelde URL en converteer het resultaat naar JSON
+    return (await fetch(defaultUrlSearch)).json();
+}
+```
+
+Dus, in eenvoudige taal, wat deze code doet:
+
+1. **Importeer de API-sleutel**: De code haalt een openbare API-sleutel op van een externe locatie.
+
+2. **Functie 'load'**: Er wordt een functie genaamd 'load' gedefinieerd die zoekresultaten ophaalt. Deze functie verwacht een object met parameters, en haalt het zoekterm daaruit.
+
+3. **URL-componenten**: Verschillende delen van de URL voor het zoekverzoek worden gedefinieerd, zoals de basis-URL, de query, de API-sleutel, en andere parameters.
+
+4. **Samenstellen van de URL**: De standaard URL voor het zoekverzoek wordt samengesteld door deze URL-componenten te combineren met het zoekterm en de API-sleutel.
+
+5. **Fetch en JSON-conversie**: Er wordt een fetch-verzoek gedaan naar de samengestelde URL, en het resultaat wordt omgezet naar JSON-formaat.
+
+6. **Return JSON-resultaat**: Het JSON-resultaat wordt geretourneerd door de functie.
+
+Kort samengevat, deze code is een stukje JavaScript dat zoekt naar bibliotheekinformatie op basis van een opgegeven zoekterm, gebruikmakend van een externe API-sleutel.
+
+
 ## Homepagina
 
 ## Loginpagina
