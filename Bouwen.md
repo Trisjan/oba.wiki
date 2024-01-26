@@ -259,7 +259,21 @@ Dit zou de code toegankelijker moeten maken voor anderen die het lezen, omdat he
 
 ## Leeslijst
 
-De leeslijstpagina bestaat uit 3 detail elementen, zodat we per categorie de media kunnen laten zien. Eerst lieten we het bovenste element open staan, zodat de gebruiker meteen zijn geleende boeken ziet. Na feedback van de opdrachtgever hebben we er toch voor gekozen om alle drie de details-elementen dicht te laten.
+De leeslijstpagina bestaat uit 3 detail elementen, zodat we per categorie de media kunnen laten zien. Eerst lieten we het bovenste element open staan, zodat de gebruiker meteen zijn geleende boeken ziet. Na feedback van de opdrachtgever hebben we er toch voor gekozen om alle drie de details-elementen dicht te laten. 
+
+### 
+De boeken worden ingeladen uit de OBA-api. Om te boeken, eboeken en luisterboeken los van elkaar in te laden hebben we een speciale url gemaakt:
+
+```js
+	const defaultUrlBooks =
+		urlBase + urlSearch + urlQuery + urlDefault + space + bookItems + urlKey + urlOutput;
+	const defaultUrleBooks =
+		urlBase + urlSearch + urlQuery + urlDefault + space + EbookItems + urlKey + urlOutput;
+	const defaultUrlAudioBooks =
+		urlBase + urlSearch + urlQuery + urlDefault + space + audioItems + urlKey + urlOutput;
+```
+
+Vervolgens konden we ze los van elkaar inladen op de leeslijst.
 
 ## Uitleningen
 
