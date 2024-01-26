@@ -152,6 +152,7 @@ Deze code is ontstaan ​​naar aanleiding van een tip van Krijn. In eerste ins
 ## Reserveringen
 
 Deze pagina is gebaseerd op de leeslijstpagina en bestaat dus ook uit cards. Om te zorgen dat ook de beschikbaarheid zichtbaar is, heb ik een nieuwe component gemaakt. Dit component heet `reservationCard` en ik heb hier de beschikbaarheid ingeladen uit hygraph. Om te zorgen dat de juiste status wordt ingeladen heb ik een 'if - else' statement gemaakt:
+
 ``` js
 {#if bookStatus}
     <span class="beschikbaar">Beschikbaar</span>
@@ -159,4 +160,6 @@ Deze pagina is gebaseerd op de leeslijstpagina en bestaat dus ook uit cards. Om 
     <span class="niet-beschikbaar">Niet beschikbaar</span>
 {/if}
 ```
+
+Ik heb ervoor gekozen om de tekst (beschikbaarheid) zwart te houden, zodat het op de groene en rode kleur alsnog goed te lezen is.
 
