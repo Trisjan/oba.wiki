@@ -277,7 +277,45 @@ Vervolgens konden we ze los van elkaar inladen op de leeslijst.
 
 ## Uitleningen
 
-Deze pagina is een combinatie van de homepage en de betalingspagina. 
+Deze pagina is een combinatie van de carousel component en de betalingspagina. 
+
+``` svelte
+<script>
+    import { SmallCarrousel, Table, Nav, Search } from '$lib/index.js';
+    export let data;
+</script>
+
+<header>
+    <Nav />
+    <Search 
+    cardData={data.apiBooks.results.concat(data.apiEBooks.results, data.apiAudioBooks.results)}/>
+    <!-- menu  -->
+</header>
+
+<section>
+<h1>Uitleningen</h1>
+<h2>Nu in bezit:</h2>
+
+<SmallCarrousel cardData={data.hygraphData.uitleengeschiedenis1}/>
+</section>
+
+<section>
+<h2>Uitleengeschiedenis</h2>
+
+<Table tableData={data.hygraphData.uitleengeschiedenis1}/>
+</section>
+
+```
+
+In het header-gedeelte van de webpagina bevinden zich de navigatie en een zoekcomponent. De navigatie wordt weergegeven door het Nav-component. Het zoekcomponent (Search) ontvangt kaartgegevens van verschillende bronnen (boeken, e-boeken en audioboeken) en toont deze gegevens op de pagina.
+
+Daaronder zijn twee secties:
+
+De eerste sectie bevat koppen die gerelateerd zijn aan uitleningen. De hoofdkop is "Uitleningen", gevolgd door een subkop "Nu in bezit:". Hieronder bevindt zich een carrouselcomponent (SmallCarrousel) dat kaartgegevens ontvangt voor items die momenteel in bezit zijn.
+
+De tweede sectie behandelt de "Uitleengeschiedenis". Het bevat een subkop met deze tekst en een tabelcomponent (Table) die uitleengegevens weergeeft, zoals waarschijnlijk verkregen uit data.hygraphData.uitleengeschiedenis1.
+
+Kort samengevat, het header-gedeelte bevat de navigatie en zoekfunctie, terwijl de secties gerelateerd zijn aan uitleningen en uitleengeschiedenis met bijbehorende koppen en componenten.
 
 ## Reserveringen
 
