@@ -29,6 +29,8 @@ export { default as Searchsvg } from './assets/search.svg';
 ```
 We hebben gebruik gemaakt van de atomic design om zo componenten te kunnen gebruiken in onze website. Door de atomic design te gebruiken kan je een hiërarchie vormen in components. Door de atomic design te gebruiken kunnen we het exporteren in de index.js. Daardoor hoeven we niet elke keer elke component in de pages importeren en de gehele route van de componenten apart definiëren.
 
+
+
 ## Betalingen
 We hebben als team geen echte of dummydata van betalingen gekregen van de opdrachtgever. Dat betekende dat we op een andere manier aan persoonlijke data moesten komen om die zoals op echte websites dynamisch in te laden. Dit deden we uiteindelijk met hygraph, omdat we dit toch al zouden gebruiken. Ik heb voor alle components een aparte schema aangemaakt en er vervolgens content voor ingevuld.
 
@@ -98,7 +100,7 @@ Om deze data te renderen op de site moest ik de juiste array aanspreken om daar 
 </section>
 
 ```
-### Zoek functie
+## Zoek functie
 
 In de bouwfase van de code heb ik de volgende functies geïmplementeerd:
 
@@ -136,5 +138,17 @@ function submitted(event) {
 ```
 
 Deze code is ontstaan ​​naar aanleiding van een tip van Krijn. In eerste instantie was ik bezig met een oude methode waarbij de pop-up uit de DOM werd verwijderd en bij een klik opnieuw werd weergegeven. Echter, deze benadering bleek iets complexer. Met de nieuwe implementatie, geïnspireerd door de informatie op [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog), is het nu eenvoudiger om de dialoogbox te beheren. Deze methode maakt het mogelijk om de weergave te regelen en zoekresultaten te filteren, wat resulteert in een meer gestructureerde en gebruiksvriendelijke code.
+
+## Homepagina
+
+## Loginpagina
+
+## Aanmeldpagina
+
+## Leeslijst
+
+## Uitleningen
+
+## Reserveringen
 
 
