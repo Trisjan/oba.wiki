@@ -1,17 +1,17 @@
 ## Color contrast analyser
-Wij hebben een kleurenpalette uitgekozen
+De opdrachtgever vond de standaard huisstijl van de OBA niet bij de mijnomgeving passen. Om dit op te lossen hebben we een nieuw kleurenpalet uitgekozen met behulp van de huisstijl.
 
-<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/93897f11-fc54-4fb8-b0a3-9cf7e37049dc" width="80%">
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/93897f11-fc54-4fb8-b0a3-9cf7e37049dc" width="50%">
 
-Deze hebben wij zo gebruikt 
+Deze kleuren hebben we getest met de color contrast analyser en het resultaat was prima.
 
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/bfbea97a-a038-4959-a0bb-c68dc135a0bd" width="20%">
 
-Uit de color contrast analyser hebben we de volgende test resultaten gekregen
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8fb6d32c-c561-42fc-ae27-35bc1b7ad343" width="20%">
 
-<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8fb6d32c-c561-42fc-ae27-35bc1b7ad343" width="40%">
+Na wat overleg met het team en de opdrachtgever kozen we toch een andere kleur uit de huisstijl. Deze kleur hebben we natuurlijk ook direct getest met de rest van de site. Dit is de uiteindelijke kleur van onze site geworden. 
 
-<img width="477" alt="Screenshot 2024-01-26 at 12 40 11" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5f4f3cdb-ca1f-4700-8a74-4bb9bfadeb9e">
+<img width="250" alt="Screenshot 2024-01-26 at 12 40 11" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5f4f3cdb-ca1f-4700-8a74-4bb9bfadeb9e">
 
 <img width="694" alt="Screenshot 2024-01-26 at 12 34 42" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/eb355478-c3d9-4e7f-9fc2-c50a2dca9138">
 
