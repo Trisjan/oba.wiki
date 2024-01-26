@@ -11,12 +11,11 @@ Deze kleuren hebben we getest met de color contrast analyser en het resultaat wa
 
 Na wat overleg met het team en de opdrachtgever kozen we toch een andere kleur uit de huisstijl. Deze kleur hebben we natuurlijk ook direct getest met de rest van de site. Dit is de uiteindelijke kleur van onze site geworden. 
 
+<img width="250" alt="Screenshot 2024-01-26 at 12 48 30" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/63143a8d-f813-46f0-b2cb-425d75492128">
+
 <img width="250" alt="Screenshot 2024-01-26 at 12 40 11" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/5f4f3cdb-ca1f-4700-8a74-4bb9bfadeb9e">
 
 <img width="694" alt="Screenshot 2024-01-26 at 12 34 42" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/eb355478-c3d9-4e7f-9fc2-c50a2dca9138">
-
-<img width="324" alt="Screenshot 2024-01-26 at 12 48 30" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/63143a8d-f813-46f0-b2cb-425d75492128">
-
 
 ## Eindresultaat testen 
 Tijdens de testfase van ons project hebben we feedback ontvangen van twee klasgenoten, wat echt waardevol was voor de ontwikkeling van onze applicatie. Ze deelden opmerkingen over de ruimte en netheid van de interface, en we waardeerden hun inzichten enorm.
