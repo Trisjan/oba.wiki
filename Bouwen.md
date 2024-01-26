@@ -259,7 +259,7 @@ Dit zou de code toegankelijker moeten maken voor anderen die het lezen, omdat he
 
 ## Leeslijst
 
-De leeslijstpagina bestaat uit 3 detail elementen, zodat we per categorie de media kunnen laten zien. 
+De leeslijstpagina bestaat uit 3 detail elementen, zodat we per categorie de media kunnen laten zien. Eerst lieten we het bovenste element open staan, zodat de gebruiker meteen zijn geleende boeken ziet. Na feedback van de opdrachtgever hebben we er toch voor gekozen om alle drie de details-elementen dicht te laten.
 
 ## Uitleningen
 
@@ -267,7 +267,7 @@ Deze pagina is een combinatie van de homepage en de betalingspagina.
 
 ## Reserveringen
 
-Deze pagina is gebaseerd op de leeslijstpagina en bestaat dus ook uit cards. Om te zorgen dat ook de beschikbaarheid zichtbaar is, heb ik een nieuwe component gemaakt. Dit component heet `reservationCard` en ik heb hier de beschikbaarheid ingeladen uit hygraph. Om te zorgen dat de juiste status wordt ingeladen heb ik een 'if - else' statement gemaakt:
+Deze pagina is gebaseerd op de leeslijstpagina en bestaat dus ook uit cards. Om te zorgen dat ook de beschikbaarheid zichtbaar is, heb ik een nieuwe component gemaakt. Dit component heet `reservationCard` en ik heb hier de beschikbaarheid ingeladen uit Hygraph. Om te zorgen dat de juiste status wordt ingeladen heb ik een 'if - else' statement gemaakt:
 
 ``` js
 {#if bookStatus}
