@@ -148,6 +148,7 @@ Deze code is ontstaan ​​naar aanleiding van een tip van Krijn. In eerste ins
 ## Leeslijst
 
 ## Uitleningen
+Deze pagina is een combinatie van de homepage en de betalingspagina.
 
 ## Reserveringen
 
