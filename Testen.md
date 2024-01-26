@@ -9,7 +9,7 @@ Deze kleuren hebben we getest met de color contrast analyser en het resultaat wa
 
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8fb6d32c-c561-42fc-ae27-35bc1b7ad343" width="20%">
 
-Na wat overleg met het team en de opdrachtgever kozen we toch een andere kleur uit de huisstijl. Deze kleur hebben we natuurlijk ook direct getest met de rest van de site. Dit is de uiteindelijke kleur van onze site geworden. 
+Na wat overleg met het team en de opdrachtgever kozen we toch een andere kleur uit de huisstijl. Deze kleur hebben we natuurlijk ook direct getest met de rest van de site. Dit is de uiteindelijke kleur van onze site geworden: 
 
 <img width="250" alt="Screenshot 2024-01-26 at 12 48 30" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/63143a8d-f813-46f0-b2cb-425d75492128">
 
@@ -31,4 +31,8 @@ Een ander punt van discussie was de waargenomen overmatige ruimte in de interfac
 ## Lighthouse 
 <img width="582" alt="Screenshot 2024-01-26 at 12 31 40" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/f8ed9267-cb79-4a3c-8e3e-bae6c8d59c75">
 
-We hebben een lighthousetest uitgevoerd en we waren erg blij met de resultaten
+We hebben een lighthousetest uitgevoerd en we waren erg blij met de resultaten. Wat nog wel verbeterd kan worden is de 'tabbaarheid' van de nav.
+
+## Expo
+
+We kregen als feedback op de expo dat we de ingeladen boeken moesten cachen. Dit konden we doen om te zorgen dat als iemand boeken inlaadt op een pagina, hij niet nog een keer dezelfde boeken in hoeft te laden als hij weer terug komt op dezelfde pagina.
