@@ -1,4 +1,4 @@
-# Color contrast analyser
+## Color contrast analyser
 Wij hebben een kleurenpalette uitgekozen
 
 <img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/93897f11-fc54-4fb8-b0a3-9cf7e37049dc" width="80%">
@@ -22,4 +22,5 @@ Een ander punt van discussie was de waargenomen overmatige ruimte in de interfac
 
 ![image](https://github.com/Trisjan/lets-jam-webapplicatie/assets/54691201/c9c55a9f-2637-47e5-9c7e-3d056dc64677)
 
-
+## Lighthouse 
+<img width="582" alt="Screenshot 2024-01-26 at 12 31 40" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/112855849/f8ed9267-cb79-4a3c-8e3e-bae6c8d59c75">
