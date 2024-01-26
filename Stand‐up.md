@@ -268,3 +268,7 @@ Belangrijk:
 Minder:
 * Pijltjes carousel
 </details>
+
+<details>
+<summary>25-01-23 Oplevering van de release-candidate</summary>
+</details>
