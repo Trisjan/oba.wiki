@@ -270,5 +270,5 @@ Minder:
 </details>
 
 <details>
-<summary>25-01-23: Oplevering van de release-candidate</summary>
+<summary>25-01-2024: Oplevering van de release-candidate</summary>
 </details>
