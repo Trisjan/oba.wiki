@@ -1,6 +1,6 @@
 > Het doel van de stand-up is dat we allemaal weten waar we voor staan. We documenteren hier alles, zodat we het kunnen bijhouden en later kunnen terugkijken. Als iemand er een dag niet was, kan diegene het teruglezen en weten dat we allemaal afspraken hebben gemaakt. Op die manier blijft iedereen bij.
 
-## Week 1 (08/01 - 12/01)
+## Week 1
 
 <details>
 <summary> 08-01-2024 </summary>
@@ -57,6 +57,7 @@ Trisjan geeft op zaterdag 13 januari een lesje over Hygraph, omdat meerdere team
 
 </details>
 
+# Week 2
 <details>
 <summary> 13-01-2024: <b>Trisjan's Hygraph 101<b>📝 </summary>
 
