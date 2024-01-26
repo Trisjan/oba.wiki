@@ -186,6 +186,94 @@ Kort samengevat, deze code is een stukje JavaScript dat zoekt naar bibliotheekin
 
 
 ## Homepagina
+```html
+<!-- Header met navigatie en zoekfunctionaliteit -->
+<header>
+    <!-- Navigatiebalk -->
+    <Nav />
+
+    <!-- Zoekbalk met doorgegeven kaartgegevens -->
+    <Search cardData={data.apiBooks.results.concat(data.apiEBooks.results, data.apiAudioBooks.results)} />
+
+    <!-- Menu - (ontbreekt in de verstrekte code) -->
+</header>
+
+<!-- Hero-sectie met welkomsttekst en logo -->
+<section class="hero-text">
+    <article>
+        <!-- Welkomsttekst met dynamische familienaam -->
+        <h1>Welkom <span>{hygraphData.families[0].name}</span> bij OBA!</h1>
+
+        <!-- Paragraaf met tekst van de homepage -->
+        <p>{homepage[0].homepageText}</p>
+    </article>
+
+    <article class="logo">
+        <!-- OBA-logo weergegeven met een dynamische bron -->
+        <img src="{Logo}" alt="oba logo" width="100%">
+    </article>
+</section>
+
+<!-- Sectie met recente boekenleeslijst -->
+<section>
+    <article>
+        <!-- Titel en tekst van de recente boekenleeslijst -->
+        <h2>Jouw recente leeslijst: <span>boeken<span></h2>
+        <p>{homepage[1].homepageText}</p>
+
+        <!-- Knop om de leeslijst te bekijken -->
+        <LinkButton buttonText="Bekijk Leeslijst" buttonLink="/leeslijst"/>
+    </article>
+
+    <article class="carousel">
+        <!-- Loop door de eerste 5 resultaten van de boeken API en toon kaarten -->
+        {#each data.apiBooks.results.slice(0, 5) as book}
+            <Card 
+                bookAuthor={book.authors}
+                bookTitle={book.titles}
+                bookUrl={book.coverimages}
+                bookDetailLink={book.detailLink}
+            />
+        {/each}
+    </article>
+</section>
+
+<!-- Sectie met recente e-boekenleeslijst -->
+<section>   
+    <article class="readinglist-text">  
+        <!-- Titel en tekst van de recente e-boekenleeslijst -->
+        <h2>Jouw recente leeslijst: <span>e-boeken<span></h2>
+        <p>{homepage[2].homepageText}</p>
+
+        <!-- Knop om de leeslijst te bekijken -->
+        <LinkButton buttonText="Bekijk Leeslijst" buttonLink="/leeslijst"/>
+    </article>
+
+    <article class="carousel">
+        <!-- Loop door de eerste 5 resultaten van de e-boeken API en toon kaarten -->
+        {#each data.apiEBooks.results.slice(0, 5) as book}
+            <Card 
+                bookAuthor={book.authors}
+                bookTitle={book.titles}
+                bookUrl={book.coverimages}
+                bookDetailLink={book.detailLink}
+            />
+        {/each}
+    </article>
+</section>
+```
+
+Dingen die zijn toegevoegd om de code leesbaar te maken:
+
+1. **Opmerkingen**: Er zijn opmerkingen toegevoegd om de verschillende delen van de code te beschrijven, zoals header, hero-sectie, secties voor boeken en e-boeken, etc.
+
+2. **Duidelijke structuur**: De code is gestructureerd in secties (header, hero, boekenleeslijst, e-boekenleeslijst) om de logica en functionaliteit duidelijk te maken.
+
+3. **Dynamische gegevens**: Dynamische gegevens worden gebruikt, zoals de familienaam in de welkomsttekst, de tekst van de homepage, de bron van het OBA-logo, en de resultaten van de boeken en e-boeken API.
+
+Dit zou de code toegankelijker moeten maken voor anderen die het lezen, omdat het nu duidelijker is welke functies en elementen zich waar bevinden.
+
+
 
 ## Loginpagina
 
