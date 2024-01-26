@@ -271,4 +271,12 @@ Minder:
 
 <details>
 <summary>25-01-2024: Oplevering van de release-candidate</summary>
+Vandaag de dag van 25-01 hebben we de oplevering gehad met de opdrachtgever. We hebben hier onze release candidate getoond. We zijn per pagina gaan doorlopen hoe deze er uit ziet en hebben we ook nog de feedback verwerkt van de laatste code design review. Mark was over het algemeen super tevreden. Hij had wel nog wat feedback voor styling maar dit waren minor issues volgens hem. Deze hebben we dan ook zelf opgepakt later op de dag. We hebben vandaag ook een nieuwe datum geprikt voor een oplevering met de designers/developers van oba. Deze zal plaats vinden in semester 4.
+
+## 
+
 </details>
+
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/2538d8d2-6963-4e84-98ce-5eeff6a6343e" width="49%">
+
+<img src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/74552944/8d28fc56-eb7d-4fab-bc29-b5a4b6c613a7" width="49%">
