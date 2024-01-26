@@ -147,7 +147,10 @@ Deze code is ontstaan ​​naar aanleiding van een tip van Krijn. In eerste ins
 
 ## Leeslijst
 
+De leeslijstpagina bestaat uit 3 detail elementen, zodat we per categorie de media kunnen laten zien. 
+
 ## Uitleningen
+
 Deze pagina is een combinatie van de homepage en de betalingspagina.
 
 ## Reserveringen
