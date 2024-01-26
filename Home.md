@@ -2,10 +2,10 @@ Welkom bij onze wiki voor de OBA-mijnomgeving!
 
 # Inhoudsopgave
 
-  * [Analyseren](/Analyseren)
-  * [Bouwen](/Bouwen)
-  * [Ontwerpen](/Ontwerpen)
+  * [Analyseren](https://github.com/Trisjan/lets-jam-webapplicatie/wiki/Analyseren)
+  * [Ontwerpen](https://github.com/Trisjan/lets-jam-webapplicatie/wiki/Ontwerpen)
+  * [Bouwen](https://github.com/Trisjan/lets-jam-webapplicatie/wiki/Bouwen)
   * [Integreren](/Integreren)
-  * [Testen](/Testen)
-  * [Stand-ups](/Stand-up)
-  * [Individueel](/Individueel)
+  * [Testen](https://github.com/Trisjan/lets-jam-webapplicatie/wiki/Testen)
+  * [Stand-ups](https://github.com/Trisjan/lets-jam-webapplicatie/wiki/Testen)
+  * [Individueel](https://github.com/Trisjan/lets-jam-webapplicatie/wiki/Individueel)
