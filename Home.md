@@ -2,10 +2,10 @@ Welkom bij onze wiki voor de OBA-mijnomgeving!
 
 # Inhoudsopgave
 
-  * [Analyseren](#analyseren)
-  * [Bouwen](#bouwen)
-  * [Ontwerpen](#ontwerpen)
-  * [Integreren](#integreren)
-  * [Testen](#testen)
-  * [Stand-ups](#stand-up)
-  * [Individueel](#individueel)
+  * [Analyseren](#Analyseren)
+  * [Bouwen](#Bouwen)
+  * [Ontwerpen](#Ontwerpen)
+  * [Integreren](#Integreren)
+  * [Testen](#Testen)
+  * [Stand-ups](#Stand-up)
+  * [Individueel](#Individueel)
