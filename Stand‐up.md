@@ -225,6 +225,15 @@ Tijdens ons teamoverleg heb ik gevraagd om feedback over mijn eigen resultaten e
 
 Opvallend was het advies om niet op woensdag te werken vanwege drukte in de middag. Ik heb dit serieus genomen en besloten aankomende woensdag vrij te nemen om de efficiëntie te verbeteren. Dit laat zien dat ik verantwoordelijkheid neem voor mijn resultaten, teamresultaten benoem en belanghebbenden informeer over mijn planning.
 
+## Emona
+### Tops
+- Flexibel met werk
+- Neemt taken flexibel op wanneer gevraagd wordt
+- rondt haar taken
+### Tips
+- Mag meer updates geven
+- "is oke om meer vragen te stellen" (Ik vind zelf dat ik hier juist meer in ben gegroeid tijdens het werken met het OBA team)
+
 </details>
 
 <details>
