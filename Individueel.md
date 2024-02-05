@@ -91,6 +91,8 @@ Tijdens de ontwerpfase heb ik mijn eigen idee geschetst voor de Homepage. Ik heb
 
 <details>
 <summary> Emona </summary>
+Met het team zijn we gaan divergeren. Door ideeën aan elkaar te presenteren en samen punten te verzamelen waar wij op moeten gaan letten. Dit allemaal met de focus op de feedback van de opdrachtgever Mark Vos. Ik heb de ideeën zitten convergeren en heb hieruit een eindontwerp kunnen creëren. Dit heb ik kunnen presenteren aan mijn teamgenoten. Het presenteren van ontwerpen vind ik erg leuk, omdat het een onderwerpsgebied is waar ik niet stil bij kan zitten.
+<img width="763" alt="Schermafbeelding 2024-02-05 om 14 38 10" src="https://github.com/Trisjan/lets-jam-webapplicatie/assets/90447045/7a4ba21a-0879-4953-91dd-a73495a2cd02">
 
 
 </details>
